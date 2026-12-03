@@ -186,7 +186,7 @@ function Home() {
                 <section className={carouselSectionClassName} aria-label="Project album art">
                     <Carousel
                         items={albums}
-                        keyExtractor={(item, index) => item.docId || item.id || index}
+                        keyExtractor={(item, index) => `${item.docId || item.id}-${index}`}
                         renderItem={(album) => (
                             <img
                                 src={album.coverUrl || DEFAULT_ALBUM_COVER}
