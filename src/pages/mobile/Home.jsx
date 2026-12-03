@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import "@obinesto/react-infinite-scroll-carousel/dist/index.css";
-import { Carousel } from "@obinesto/react-infinite-scroll-carousel";
+import { Carousel } from "../../components/InfiniteScrollCarousel/InfiniteScrollCarousel";
 import "../Home.css";
 
 const TESTIMONIALS = [

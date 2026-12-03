@@ -1,7 +1,6 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
-import "@obinesto/react-infinite-scroll-carousel/dist/index.css";
-import { Carousel } from "@obinesto/react-infinite-scroll-carousel";
+import { Carousel } from "../components/InfiniteScrollCarousel/InfiniteScrollCarousel";
 import Footer from "../components/Footer";
 import TrapezoidFrame from "../components/TrapezoidFrame/TrapezoidFrame";
 import "./Home.css";
